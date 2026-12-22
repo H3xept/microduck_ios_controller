@@ -17,7 +17,7 @@ jobs:
     name: Xcode project matches project.yml
     runs-on: macos-26
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - run: brew install xcodegen
       - run: xcodegen generate
       - name: Check for differences
@@ -31,7 +31,7 @@ jobs:
     name: Build and unit tests
     runs-on: macos-26
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Pick an iPhone simulator
         id: simulator
         run: |
