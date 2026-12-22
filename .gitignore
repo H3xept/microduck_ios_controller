@@ -1,0 +1,16 @@
+# Xcode
+build/
+DerivedData/
+*.xcresult
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Local signing settings (see Config/Signing.xcconfig)
+Config/Signing.local.xcconfig
+
+# Mock robot (Python)
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store

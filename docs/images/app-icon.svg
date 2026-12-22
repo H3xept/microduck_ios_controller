@@ -1,0 +1,31 @@
+<!-- Original artwork for Microduck. MIT licensed with the rest of the repository. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262B3F"/><stop offset="1" stop-color="#0A0C12"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC72E" stop-opacity="0.28"/><stop offset="1" stop-color="#FFC72E" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="512" cy="540" r="440" fill="url(#glow)"/>
+  <g transform="translate(74 122) scale(1.5)">
+<g id="duck">
+  <ellipse cx="255" cy="478" rx="150" ry="14" fill="#000" opacity="0.28"/>
+  <g stroke="#FF8A1F" stroke-width="16" stroke-linecap="round" fill="none">
+    <path d="M222 410 L214 462"/><path d="M292 412 L298 466"/>
+  </g>
+  <g fill="#FF8A1F" stroke="#FF8A1F" stroke-width="6" stroke-linejoin="round">
+    <path d="M214 462 L178 476 Q200 482 246 476 Z"/>
+    <path d="M298 466 L268 478 Q292 484 336 476 Z"/>
+  </g>
+  <path fill="#FFC72E" d="M78 232 Q118 262 150 268 Q190 226 262 214 Q372 206 410 290 Q430 360 372 410 Q320 446 238 442 Q140 438 100 380 Q70 330 78 232 Z"/>
+  <path fill="#F0AE12" d="M162 300 Q240 262 330 300 Q300 366 214 366 Q168 356 162 300 Z"/>
+  <line x1="338" y1="104" x2="326" y2="58" stroke="#8C93A8" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="325" cy="52" r="13" fill="#FF5A4E"/>
+  <circle cx="321" cy="48" r="4" fill="#fff" opacity="0.7"/>
+  <circle cx="348" cy="186" r="86" fill="#FFC72E"/>
+  <path fill="#FF8A1F" d="M412 176 Q480 164 506 190 Q500 206 470 210 Q440 214 414 208 Z"/>
+  <path fill="#E9700F" d="M416 206 Q450 214 484 206 Q470 232 420 226 Z"/>
+  <circle cx="378" cy="162" r="15" fill="#1B1D26"/>
+  <circle cx="383" cy="157" r="5" fill="#fff"/>
+  <ellipse cx="372" cy="212" rx="16" ry="10" fill="#FF9440" opacity="0.55"/>
+</g></g>
+</svg>

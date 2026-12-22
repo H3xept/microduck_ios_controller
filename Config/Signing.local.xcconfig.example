@@ -1,0 +1,8 @@
+// Copy this file to Signing.local.xcconfig in the same folder and set your own values.
+// Git ignores Signing.local.xcconfig, so your team ID stays on your machine.
+//
+// Find your team ID in Xcode > Settings > Accounts, or under Membership details
+// at https://developer.apple.com/account. A free personal team works for your own iPhone.
+
+DEVELOPMENT_TEAM = ABCDE12345
+BUNDLE_ID_PREFIX = com.yourname

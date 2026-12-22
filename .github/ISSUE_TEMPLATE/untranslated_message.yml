@@ -1,0 +1,23 @@
+name: Untranslated server message
+description: The app shows Chinese text from the robot.
+labels: [translation]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: Exact text
+      description: Copy the Chinese text exactly as the app shows it, including numbers and punctuation.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Where did it appear?
+      description: The screen and the action that showed the message.
+    validations:
+      required: true
+  - type: input
+    id: english
+    attributes:
+      label: Suggested English (optional)

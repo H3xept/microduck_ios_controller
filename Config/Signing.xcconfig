@@ -1,0 +1,10 @@
+// Signing settings for every target.
+//
+// These defaults build for the iOS Simulator without an Apple developer account.
+// To run on an iPhone, copy Signing.local.xcconfig.example to Signing.local.xcconfig
+// and set your own team and bundle ID prefix. Git ignores Signing.local.xcconfig.
+
+DEVELOPMENT_TEAM =
+BUNDLE_ID_PREFIX = com.example
+
+#include? "Signing.local.xcconfig"

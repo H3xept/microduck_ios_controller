@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a new control, screen or improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: Describe the task or the problem, not only the solution. For example, "I want to replay the last trick without scrolling".
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How could the app support it?
+  - type: textarea
+    id: robot
+    attributes:
+      label: Robot support
+      description: Does the robot's console already offer this? Name the endpoint or the console feature, if you know it.
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I want to implement this myself.
